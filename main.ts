@@ -7,6 +7,12 @@
 // removes the output directory itself. It clears only the entries inside
 // it and leaves the directory in place.
 //
+// Entry contract (finisher note): this file is only a courier. It never
+// edits game/ or screenshots/ — it copies them verbatim — and the only
+// file it generates is dossier.json. If buildDossier refuses the entry,
+// nothing is written and the process exits non-zero, so a bad dossier
+// can never silently ship.
+//
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
