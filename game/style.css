@@ -1,0 +1,26 @@
+/* Copper Canyon Grand Prix — page chrome. The game itself is canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #171310; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage { width: min(1280px, 100vw); padding: 12px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #d9a55f;
+  cursor: pointer;
+}
+#help {
+  margin: 10px 4px 0;
+  color: #b9ac9c;
+  font-size: 14px;
+  text-align: center;
+}
